@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gables Corporate Plaza - Now Leasing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: #ffffff;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            padding: 30px 20px;
+        }
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            font-weight: 600;
+            color: #d4af37;
+            letter-spacing: 2px;
+        }
+        .address {
+            font-size: 0.9em;
+            color: #b8b8b8;
+            letter-spacing: 2px;
+            margin-top: 5px;
+        }
+        .now-leasing {
+            background: linear-gradient(135deg, #d4af37 0%, #b8860b 100%);
+            color: #1a1a2e;
+            text-align: center;
+            padding: 15px;
+            font-size: 1.5em;
+            font-weight: 600;
+            letter-spacing: 3px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3em;
+            color: #d4af37;
+            margin: 25px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .suite-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .suite-card.coming-soon {
+            opacity: 0.85;
+            border-style: dashed;
+        }
+        .suite-info {
+            flex: 1;
+        }
+        .suite-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4em;
+            font-weight: 600;
+            color: #ffffff;
+        }
+        .suite-details {
+            font-size: 0.95em;
+            color: #b8b8b8;
+            margin-top: 3px;
+        }
+        .suite-price {
+            text-align: right;
+        }
+        .price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #d4af37;
+        }
+        .price-label {
+            font-size: 0.75em;
+            color: #888;
+        }
+        .badge {
+            display: inline-block;
+            background: #d4af37;
+            color: #1a1a2e;
+            font-size: 0.7em;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-left: 10px;
+        }
+        .badge.coming {
+            background: rgba(212, 175, 55, 0.3);
+            color: #d4af37;
+        }
+        .contact-section {
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 10px;
+            padding: 25px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .contact-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2em;
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+        .contact-info {
+            font-size: 1em;
+            color: #e0e0e0;
+            line-height: 1.8;
+        }
+        .contact-info a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+        .phone-big {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5em;
+            font-weight: 600;
+            color: #d4af37;
+            margin: 10px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            font-size: 0.85em;
+            color: #666;
+        }
+        .building-features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature {
+            background: rgba(212, 175, 55, 0.1);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            color: #b8b8b8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-text">GABLES CORPORATE PLAZA</div>
+            <div class="address">2100 PONCE DE LEON BOULEVARD • CORAL GABLES</div>
+        </div>
+
+        <div class="now-leasing">NOW LEASING</div>
+
+        <div class="building-features">
+            <span class="feature">Class A Office</span>
+            <span class="feature">24/7 Access</span>
+            <span class="feature">On-site Parking</span>
+            <span class="feature">Concierge</span>
+        </div>
+
+        <div class="section-title">✦ Available Now</div>
+
+        <div class="suite-card">
+            <div class="suite-info">
+                <div class="suite-number">Suite 600 <span class="badge">6th Floor</span></div>
+                <div class="suite-details">1,685 RSF</div>
+            </div>
+            <div class="suite-price">
+                <div class="price">$55</div>
+                <div class="price-label">per RSF</div>
+            </div>
+        </div>
+
+        <div class="suite-card">
+            <div class="suite-info">
+                <div class="suite-number">Suite 602 <span class="badge">6th Floor</span></div>
+                <div class="suite-details">1,120 RSF • Private Terrace</div>
+            </div>
+            <div class="suite-price">
+                <div class="price">$55</div>
+                <div class="price-label">per RSF</div>
+            </div>
+        </div>
+
+        <div class="suite-card">
+            <div class="suite-info">
+                <div class="suite-number">Suite 604 <span class="badge">6th Floor</span></div>
+                <div class="suite-details">2,500 RSF</div>
+            </div>
+            <div class="suite-price">
+                <div class="price">$55</div>
+                <div class="price-label">per RSF</div>
+            </div>
+        </div>
+
+        <div class="suite-card">
+            <div class="suite-info">
+                <div class="suite-number">Suite 1090 <span class="badge">10th Floor</span></div>
+                <div class="suite-details">2,000 RSF</div>
+            </div>
+            <div class="suite-price">
+                <div class="price">$48</div>
+                <div class="price-label">per RSF</div>
+            </div>
+        </div>
+
+        <div class="section-title">✦ Coming May 1st</div>
+
+        <div class="suite-card coming-soon">
+            <div class="suite-info">
+                <div class="suite-number">Suite 920 <span class="badge coming">May 1</span></div>
+                <div class="suite-details">2,198 RSF • 9th Floor</div>
+            </div>
+            <div class="suite-price">
+                <div class="price">$52</div>
+                <div class="price-label">per RSF</div>
+            </div>
+        </div>
+
+        <div class="suite-card coming-soon">
+            <div class="suite-info">
+                <div class="suite-number">Suite 930 <span class="badge coming">May 1</span></div>
+                <div class="suite-details">1,500 RSF • 9th Floor</div>
+            </div>
+            <div class="suite-price">
+                <div class="price">$52</div>
+                <div class="price-label">per RSF</div>
+            </div>
+        </div>
+
+        <div class="suite-card coming-soon">
+            <div class="suite-info">
+                <div class="suite-number">Suite 1180 <span class="badge coming">May 1</span></div>
+                <div class="suite-details">1,677 RSF • 11th Floor</div>
+            </div>
+            <div class="suite-price">
+                <div class="price">$52</div>
+                <div class="price-label">per RSF</div>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <div class="contact-title">Schedule a Tour</div>
+            <div class="contact-info">
+                <a href="mailto:info@gablescorporateplaza.com">info@gablescorporateplaza.com</a>
+                <div class="phone-big">305-972-4363</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 Gables Corporate Plaza
+        </div>
+    </div>
+</body>
+</html>
