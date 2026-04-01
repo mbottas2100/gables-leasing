@@ -82,6 +82,12 @@
             color: #b8b8b8;
             margin-top: 3px;
         }
+        .suite-perk {
+            font-size: 0.85em;
+            color: #d4af37;
+            margin-top: 5px;
+            font-weight: 500;
+        }
         .suite-price {
             text-align: right;
         }
@@ -146,20 +152,6 @@
             font-size: 0.85em;
             color: #666;
         }
-        .building-features {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-            margin: 20px 0;
-        }
-        .feature {
-            background: rgba(212, 175, 55, 0.1);
-            padding: 8px 15px;
-            border-radius: 20px;
-            font-size: 0.85em;
-            color: #b8b8b8;
-        }
     </style>
 </head>
 <body>
@@ -171,19 +163,13 @@
 
         <div class="now-leasing">NOW LEASING</div>
 
-        <div class="building-features">
-            <span class="feature">Class A Office</span>
-            <span class="feature">24/7 Access</span>
-            <span class="feature">On-site Parking</span>
-            <span class="feature">Concierge</span>
-        </div>
-
         <div class="section-title">✦ Available Now</div>
 
         <div class="suite-card">
             <div class="suite-info">
                 <div class="suite-number">Suite 600 <span class="badge">6th Floor</span></div>
                 <div class="suite-details">1,685 RSF</div>
+                <div class="suite-perk">✦ Private Terrace at no additional cost</div>
             </div>
             <div class="suite-price">
                 <div class="price">$55</div>
@@ -194,7 +180,8 @@
         <div class="suite-card">
             <div class="suite-info">
                 <div class="suite-number">Suite 602 <span class="badge">6th Floor</span></div>
-                <div class="suite-details">1,120 RSF • Private Terrace</div>
+                <div class="suite-details">1,120 RSF</div>
+                <div class="suite-perk">✦ Private Terrace at no additional cost</div>
             </div>
             <div class="suite-price">
                 <div class="price">$55</div>
@@ -206,6 +193,7 @@
             <div class="suite-info">
                 <div class="suite-number">Suite 604 <span class="badge">6th Floor</span></div>
                 <div class="suite-details">2,500 RSF</div>
+                <div class="suite-perk">✦ Private Terrace at no additional cost</div>
             </div>
             <div class="suite-price">
                 <div class="price">$55</div>
@@ -224,11 +212,11 @@
             </div>
         </div>
 
-        <div class="section-title">✦ Coming May 1st</div>
+        <div class="section-title">✦ Coming Soon</div>
 
         <div class="suite-card coming-soon">
             <div class="suite-info">
-                <div class="suite-number">Suite 920 <span class="badge coming">May 1</span></div>
+                <div class="suite-number">Suite 920 <span class="badge coming">Coming Soon</span></div>
                 <div class="suite-details">2,198 RSF • 9th Floor</div>
             </div>
             <div class="suite-price">
@@ -239,7 +227,7 @@
 
         <div class="suite-card coming-soon">
             <div class="suite-info">
-                <div class="suite-number">Suite 930 <span class="badge coming">May 1</span></div>
+                <div class="suite-number">Suite 930 <span class="badge coming">Coming Soon</span></div>
                 <div class="suite-details">1,500 RSF • 9th Floor</div>
             </div>
             <div class="suite-price">
@@ -250,7 +238,7 @@
 
         <div class="suite-card coming-soon">
             <div class="suite-info">
-                <div class="suite-number">Suite 1180 <span class="badge coming">May 1</span></div>
+                <div class="suite-number">Suite 1180 <span class="badge coming">Coming Soon</span></div>
                 <div class="suite-details">1,677 RSF • 11th Floor</div>
             </div>
             <div class="suite-price">
